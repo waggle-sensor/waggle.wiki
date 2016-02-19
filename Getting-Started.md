@@ -14,23 +14,23 @@ The following hardware is needed to setup up the waggle node controller.
 
 * eMMC memory card and USB SD-card adapter
 
-   <img src="pictures/eMMC_and_USB_adapter_pieces.jpg" width="160">
+   <img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/eMMC_and_USB_adapter_pieces.jpg" width="160">
 
    Since eMMC's do not have a standardized connector, Hardkernel eMMC's come with an eMMC module reader with a standard microSD card connector.
 
 * micro SD-card
 
-   <img src="pictures/SD-card.jpg" width="80">
+   <img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/SD-card.jpg" width="80">
 
 * USB network adapter
 
-   <img src="pictures/USB-LAN-adapter.jpg" width="320">
+   <img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/USB-LAN-adapter.jpg" width="320">
 
    A USB 2.0 to ethernet network adapter.
 
 * Power adapter with barrel plug
 
-   <img src="pictures/barrel_power_plug.jpg" width="320">
+   <img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/barrel_power_plug.jpg" width="320">
 
    Specification: 5V 2A DC input
 
@@ -38,7 +38,7 @@ The following hardware is needed to setup up the waggle node controller.
 
 To use the node controller you need to copy the waggle image (a modified ubuntu) onto an eMMC memory card. To connect the eMMC with your computer, connect the eMMC with the eMMC/microSD adapter and plug that into a common microSD/USB adapter which in turn can be plugged into the USB port of a computer:
 
-<img src="pictures/eMMC_in_USB_adapter.jpg" width="320">
+<img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/eMMC_in_USB_adapter.jpg" width="320">
 
 Please follow these instructions to copy the waggle image onto the eMMC memory card: [copy_waggle_image_to_memory_card.md](./copy_waggle_image_to_memory_card.md)
 
@@ -46,17 +46,17 @@ The SD-card does not need a copy of the waggle image. The waggle software on the
 
 Once the eMMC memory has copy of the waggle image, both memory cards can be plugged into the ODROID. You can find both memory card slots on the bottom side of the ODROID. 
 
-<img src="pictures/ODROID-C1+_bottom.jpg" width="320">
+<img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/ODROID-C1+_bottom.jpg" width="320">
 
 The final result should look like this:
 
-<img src="pictures/ODROID-C1+_bottom_with_memory.jpg" width="320">
+<img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/ODROID-C1+_bottom_with_memory.jpg" width="320">
 
 ## Turn on the node controller
 
 The ODROID does not have a power button. Once you plug in the barrel power plug the device will try to boot an OS from the eMMC (or from SD-card if the eMMC is missing).
 
-<img src="pictures/barrel_power_plug.jpg" width="320">
+<img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/barrel_power_plug.jpg" width="320">
 
 Note that the ODROID has two LED's. The red "PWR" LED indicates that the device has power. The blue "ALIVE" can indicate three different states (copied from the ODROID C1+ user manual):
 * Is on (solid light) when the bootloader is running (Takes a few seconds)
@@ -65,14 +65,14 @@ Note that the ODROID has two LED's. The red "PWR" LED indicates that the device 
 
 Both LED's activated:
 
-<img src="pictures/PWR_and_ALIVE_LEDs.jpg" width="320">
+<img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/PWR_and_ALIVE_LEDs.jpg" width="320">
 
 ## Connect to the node controller
 
 ### Ethernet
 The ethernet port on the ODROID currently is reserved for an extension node (or "guest node") and thus has a static IP address assigned. To connect the node controller with your network use the USB network adapter. 
 
-<img src="pictures/USB-LAN_adapter_connected.jpg" width="480">
+<img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/USB-LAN_adapter_connected.jpg" width="480">
 
 Instructions how to find the IP address of the node controller in your network and to login into the device using ssh can be found here:
 
