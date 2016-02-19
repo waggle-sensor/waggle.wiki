@@ -1,6 +1,5 @@
 * [Home](https://github.com/waggle-sensor/waggle/wiki)
 * Getting Started
-  * Overview of Waggle platform
-  * Assembling a Waggle kit
+  * Assembling Waggle kit hardware
   * Creating system images
   * Configuring node controller
