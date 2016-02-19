@@ -22,7 +22,7 @@ A low-cost single board computer with an 1.5Ghz quad core ARM processor and 1GB 
    
    [ODROID C1+ technical details](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G143703355573&tab_idx=2)
 
-### ODROID-XU4 (Guest Node)
+### Guest Node (ODROID-XU4)
 
 * eMMC memory card and USB SD-card adapter
 
