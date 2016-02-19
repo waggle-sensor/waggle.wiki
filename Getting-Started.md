@@ -84,7 +84,9 @@ TODO
 ### External monitor and keyboard
 If you want, you can use the HDMI connector on the ODROID to connect an external monitor and the USB ports to connect a keyboard. This should not be needed, especially for waggle users, but can be helpful for debugging if you are unable to establish an ssh connection.
 
-## Configure node controller software
+# Configuring the Node Controller
+
+## Changing the password
 
 _Security note_: The waggle images come with default password "waggle" for both root and user "waggle". To avoid unsolicited access to the node, please change the passwords using the linux command "passwd":
 
@@ -103,9 +105,11 @@ BEEHIVE_HOST=<ip> ./configure
 
 For more details see the node controller [README.md](../nodecontroller/README.md).
 
+## Configuring guest node
+TODO: ...
 
-## start/configure sensor?
+## Configuring sensors
 TODO: add sensor ?
 
-## view results from server
+## Viewing Results from Beehive Server
 TODO: results from our server or user server ?
