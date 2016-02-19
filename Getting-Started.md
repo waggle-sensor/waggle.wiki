@@ -1,16 +1,26 @@
-This guide explains how to set up a nodecontroller and send sensor data to a beehive server.
+# Assembling a Waggle Node
 
-## Hardware requirements
-The following hardware is needed to setup up the waggle node controller.
+In this section, we'll give a brief overview of the Waggle Node hardware and then walkthrough the entire assembly process of a node.
 
-* ODROID-C1+
+## Overview of the Hardware
 
-   <img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/ODROID-C1%2B.jpg" width="320">
+The following components make up the Waggle Node.
+
+### System Manager (Wagman)
+
+The Wagman is responsible for powering and monitoring the health of the node controller and guest node.
+
+### Node Controller (ODROID-C1+)
+
+The node controller is responsible for aggregating 
+
+<img src="https://github.com/waggle-sensor/waggle/blob/master/user_documentation/pictures/ODROID-C1%2B.jpg" width="320">
    
-   A low-cost single board computer with an 1.5Ghz quad core ARM processor and 1GB RAM. More technical details can be found on the manufacturer website:
+A low-cost single board computer with an 1.5Ghz quad core ARM processor and 1GB RAM. More technical details can be found on the manufacturer website:
    
    [ODROID C1+ technical details](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G143703355573&tab_idx=2)
-   
+
+### ODROID-XU4 (Guest Node)
 
 * eMMC memory card and USB SD-card adapter
 
