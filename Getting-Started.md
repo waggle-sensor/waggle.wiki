@@ -1,4 +1,4 @@
-This guide will provide a complete description of how to set up a Waggle Node from scratch.
+This guide will provide a complete description of how to set up a Waggle Node.
 
 # Configuring the Hardware
 
