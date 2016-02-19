@@ -5,7 +5,7 @@ The following hardware is needed to setup up the waggle node controller.
 
 * ODROID-C1+
 
-   <img src="https://github.com/waggle-sensor/waggle/pictures/ODROID-C1+.jpg" width="320">
+   <img src="/user_documentation/pictures/ODROID-C1+.jpg" width="320">
    
    A low-cost single board computer with an 1.5Ghz quad core ARM processor and 1GB RAM. More technical details can be found on the manufacturer website:
    
