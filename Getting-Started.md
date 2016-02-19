@@ -1,8 +1,10 @@
-# Assembling a Waggle Node
+This guide will provide a complete description of how to set up a Waggle Node from scratch.
 
-In this section, we'll give a brief overview of the Waggle Node hardware and then walkthrough the entire assembly process of a node.
+# Configuring the Hardware
 
-## Overview of the Hardware
+In this section, we'll give a brief overview of the Waggle node hardware and then walkthrough the entire assembly process of a node. If you have a pre-assembled Waggle node, feel free to skip to the next section.
+
+## Overview of the Components
 
 The following components make up the Waggle Node.
 
