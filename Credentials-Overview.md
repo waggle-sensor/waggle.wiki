@@ -76,7 +76,9 @@ client is attempting to authenticate with.
 One suggestion has been doing away with these altogether and just using a strong
 random token as a RabbitMQ password. Since RabbitMQ client certificates are
 generated much more often that server certificates, this _may_ be simpler to
-manage and understand by anyone not familiar with the details of TLS / SSL.
+manage and understand by anyone not familiar with the details of TLS / SSL. (I
+don't think it's controversial to say a password is easier to understand than a
+PKI system.)
 
 In that case, managing TLS / SSL would be a much less frequent activity and
 limited to just the server side, hence easier to control and automate.
