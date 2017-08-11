@@ -68,9 +68,9 @@ to use them. ("Node" could mean an actual node, a test publisher machine, etc.)
 
 Client credentials do _not_ need to be on Beehive. All Beehive requires is the
 CA's certificate to verify that a client certificate was signed. (It's ok if
-they are, but I'd suggest getting the design right so that RabbitMQ client
-credentials can be rotated relatively easy instead of storing them and putting
-old ones back on the node over and over again.)
+they are, but they aren't used for authentication and I'd suggest getting the
+design right so that RabbitMQ client credentials can be rotated relatively easy
+instead of storing them and putting old ones back on the node over and over again.)
 
 Note that the CN (Common Name) field must match the RabbitMQ username that a
 client is attempting to authenticate with.
