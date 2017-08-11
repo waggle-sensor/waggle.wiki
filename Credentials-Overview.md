@@ -2,10 +2,11 @@
 
 ## Credentials In-Use
 
-* TLS Certificate / Private Key (CA) TLS Certificate / Private Key (RabbitMQ
-* server) TLS Certificate / Private Key (Nginx server) TLS Certificates /
-* Private Keys (RabbitMQ client credentials per-node) SSH public / private keys
-* (Reverse tunnel credentials per-node)
+* TLS Certificate / Private Key (CA)
+* TLS Certificate / Private Key (RabbitMQ server)
+* TLS Certificate / Private Key (Nginx server)
+* TLS Certificates / Private Keys (RabbitMQ client credentials per-node)
+* SSH public / private keys (Reverse tunnel credentials per-node)
 
 ## What's Essential?
 
