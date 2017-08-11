@@ -28,7 +28,9 @@ available for verification.
 ### SSH public / private keys (Reverse tunnel credentials per-node)
 
 Beehive _must_ have a backup of the authorized SSH _public_ keys each node will
-offer. Strictly speaking, Beehive does _not_ need the node private keys.
+offer. Strictly speaking, Beehive does _not_ need the node private keys. For
+example, the key pair _could_ be generated on a node at build time and
+registering it would copy the public key to beehive.
 
 Nodes _must_ have their public and private keys. If we're concerned about data
 corruption of _individual files_ on the node, we could consider keeping a
@@ -45,7 +47,7 @@ waggle_keyn.pub
 ```
 
 which are just duplicates of the same key and have SSH try each one. I'm not
-convinced that required though.
+convinced that's required though.
 
 ## What About the Others?
 
