@@ -69,3 +69,6 @@ CA's certificate to verify that a client certificate was signed. (It's ok if
 they are, but I'd suggest getting the design right so that RabbitMQ client
 credentials can be rotated relatively easy instead of storing them and putting
 old ones back on the node over and over again.)
+
+Note that the CN (Common Name) field must match the RabbitMQ username that a
+client is attempting to authenticate with.
