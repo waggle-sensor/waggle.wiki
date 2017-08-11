@@ -82,3 +82,10 @@ password is easier to understand than a PKI system.)
 
 In that case, managing TLS / SSL would be a much less frequent activity and
 limited to just the server side, hence easier to control and automate.
+
+## Other Concerns?
+
+Currently the config file the CA uses defaults to using a SHA1 hash for signing.
+I don't have a good sense of how much that puts us at risk, but the SHA1 is
+being deprecated, so the adhere to best practice, we should move to SHA256 and
+regenerate our certificates.
