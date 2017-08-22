@@ -1,8 +1,4 @@
-# Data Pipeline
-
-## Overview
-
-The backbone of our current data pipeline is RabbitMQ.
+# Data Pipeline Overview
 
 ## Sensor Data
 
