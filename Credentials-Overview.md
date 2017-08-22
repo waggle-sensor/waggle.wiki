@@ -1,6 +1,4 @@
-# Credentials Overview
-
-## Credentials In-Use
+# Credentials In-Use
 
 * TLS Certificate / Private Key (CA)
 * TLS Certificate / Private Key (RabbitMQ server)
@@ -8,11 +6,11 @@
 * TLS Certificates / Private Keys (RabbitMQ client credentials per-node)
 * SSH public / private keys (Reverse tunnel credentials per-node)
 
-## What's Essential?
+# What's Essential?
 
 Out of these, the following are absolutely critical.
 
-### TLS Certificate / Private Key (CA)
+## TLS Certificate / Private Key (CA)
 
 The CA's private key _absolutely must_ be kept secure and both the certificate
 and private key _must_ be backed up!
@@ -25,7 +23,7 @@ The CA's certificate, on the other hand, is _public_ knowledge. This could be
 (should be?) _preloaded_ on the nodes, on Github, etc to ensure it's already
 available for verification.
 
-### SSH public / private keys (Reverse tunnel credentials per-node)
+## SSH public / private keys (Reverse tunnel credentials per-node)
 
 Beehive _must_ have a backup of the authorized SSH _public_ keys each node will
 offer. Strictly speaking, Beehive does _not_ need the node private keys. For
@@ -49,19 +47,19 @@ waggle_keyn.pub
 which are just duplicates of the same key and have SSH try each one. I'm not
 convinced that's required though.
 
-## What About the Others?
+# What About the Others?
 
-### TLS Certificate / Private Key (RabbitMQ server)
+## TLS Certificate / Private Key (RabbitMQ server)
 
 A new RabbitMQ server certificate can be generated and signed by the CA whenever
 we want.
 
-### TLS Certificate / Private Key (Nginx server)
+## TLS Certificate / Private Key (Nginx server)
 
 A new Nginx server certificate can be generated and signed by the CA whenever we
 want.
 
-### TLS Certificates / Private Keys (RabbitMQ client credentials per-node)
+## TLS Certificates / Private Keys (RabbitMQ client credentials per-node)
 
 Client certificates / privates keys _must_ be on the right "node" in intending
 to use them. ("Node" could mean an actual node, a test publisher machine, etc.)
@@ -85,7 +83,7 @@ password is easier to understand than a PKI system.)
 In that case, managing TLS / SSL would be a much less frequent activity and
 limited to just the server side, hence easier to control and automate.
 
-## Other Concerns?
+# Other Concerns?
 
 Currently the config file the CA uses defaults to using a SHA1 hash for signing.
 I don't have a good sense of how much that puts us at risk, but the SHA1 is
