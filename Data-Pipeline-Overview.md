@@ -29,7 +29,7 @@ for `coresense:3` will be bound to `plugins-in` using the match `coresense:3`.
 
 After post processing a message, it will be output with similar (check this)
 headers as before but with a JSON body  consisting of all the extracted parameters
-by the worker.
+by the worker. These messages are sent to the `plugins-out` exchange.
 
 ## System Metric Messages
 
