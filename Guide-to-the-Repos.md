@@ -38,3 +38,13 @@ Contains firmware and tools for the Wagman, our custom device for monitoring and
 ### [sensors](https://github.com/waggle-sensor/sensors)
 
 Contains firmware and tools for the Coresense, our custom sensor board used to collect a wide-variety of environmental data. This is currently configured to be read by a plugin on the node controller.
+
+## Public Tools and Libraries
+
+### [pywaggle](https://github.com/waggle-sensor/pywaggle)
+
+pywaggle is our Python module providing a variety of functionality for things like writing plugins and encoding / decoding our custom protocols.
+
+### [data-tools](https://github.com/waggle-sensor/data-tools)
+
+Contains a variety of tools for working with the datasets.
