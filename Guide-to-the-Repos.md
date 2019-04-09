@@ -47,7 +47,7 @@ pywaggle is our Python module providing a variety of functionality for things li
 
 ### [eWaggle](https://github.com/waggle-sensor/eWaggle)
 
-eWaggle is an in-development C/C++ implementation of similar functionality to the [pywaggle](https://github.com/waggle-sensor/pywaggle) module.
+eWaggle is an in-development C/C++ implementation of similar functionality to the [pywaggle](https://github.com/waggle-sensor/pywaggle) module targetting small devices and microcontrollers.
 
 ### [data-tools](https://github.com/waggle-sensor/data-tools)
 
