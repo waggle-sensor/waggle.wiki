@@ -1,22 +1,13 @@
 # Guide to the Repos
 
-The Waggle codebase is composed of a number of different repos. This document is intended to
-provide an understanding of how all of this fits together.
+The Waggle code base consists of a number of different repos. This document is intended to
+provide an overview of how all of these them together.
 
-## Main Components
-
-Most of the software falls under one of the following categories:
-
-* Beehive Stack
-* Node Stack
-* Hardware and Sensors
-* Data Tools
-
-### Beehive Stack
+## Beehive Stack
 
 * [Beehive Server](https://github.com/waggle-sensor/beehive-server). Container code and tools for all the main services on the server side.
 
-### Node Stack
+## Node Stack
 
 The node stack is broken up into a few repos which are deployed to the node controller and edge processor devices.
 
