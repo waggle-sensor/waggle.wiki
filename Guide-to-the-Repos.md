@@ -13,7 +13,7 @@ Container code and tools for all the main services on the server side.
 
 ## Node Stack
 
-The node stack makes up all the node which gets collectively deployed to nodes. It's broken up into a few repos which are deployed to the node controller and edge processor devices.
+The node stack makes up all the node which gets collectively deployed to nodes. It's broken up into a few repos which are deployed to the node controller and edge processor devices. We also include firmware for both of our custom boards, the wagman and the coresense.
 
 ### [core](https://github.com/waggle-sensor/core)
 
