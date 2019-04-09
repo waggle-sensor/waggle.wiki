@@ -1,7 +1,7 @@
 # Guide to the Repos
 
 The Waggle code base consists of a number of different repos. This document is intended to
-provide an overview of how all of these them together.
+provide an overview of how all of these fit together.
 
 ## Beehive Stack
 
