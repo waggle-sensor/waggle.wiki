@@ -41,6 +41,10 @@ Contains firmware and tools for the Coresense, our custom sensor board used to c
 
 ## Public Tools and Libraries
 
+### [data-tools](https://github.com/waggle-sensor/data-tools)
+
+Contains a variety of tools for working with the datasets.
+
 ### [pywaggle](https://github.com/waggle-sensor/pywaggle)
 
 pywaggle is our Python module providing a variety of functionality for things like writing plugins and working with our custom protocols.
@@ -48,7 +52,3 @@ pywaggle is our Python module providing a variety of functionality for things li
 ### [eWaggle](https://github.com/waggle-sensor/eWaggle)
 
 eWaggle is an in-development C/C++ implementation of similar functionality to the [pywaggle](https://github.com/waggle-sensor/pywaggle) module targetting small devices and microcontrollers.
-
-### [data-tools](https://github.com/waggle-sensor/data-tools)
-
-Contains a variety of tools for working with the datasets.
