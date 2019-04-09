@@ -5,7 +5,7 @@ provide an overview of how all of these them together.
 
 ## Beehive Stack
 
-The beehive stack makes up the server side code. It consists primarily of Docker containers and a set of tools for exporting our datasets.
+The beehive stack is our server side code base. It consists primarily of Docker containers and a set of tools for exporting our datasets.
 
 ### [beehive-server](https://github.com/waggle-sensor/beehive-server)
 
