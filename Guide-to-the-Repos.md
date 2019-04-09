@@ -17,20 +17,24 @@ The node stack makes up all the node which gets collectively deployed to nodes. 
 
 ### [core](https://github.com/waggle-sensor/core)
 
-Code common to node controller and edge processor.
+Contains code and tools common to node controller and edge processor.
 
 ### [nodecontroller](https://github.com/waggle-sensor/nodecontroller)
 
-Code specific to node controller - in particular, code related to managing connectivity and data movement in the node.
+Contains code and tools specific to node controller, in particular, things related to node level tasks suchs as registration and managing connections to beehive.
 
 ### [edge_processor](https://github.com/waggle-sensor/edge_processor)
 
-Code specific to edge processor - in particular, code related to image and audio processing.
+Contains code and tools specific to edge processor, in particular, related to the image and audio processing pipeline.
+
+### [plugin_manager](https://github.com/waggle-sensor/plugin_manager)
+
+Contains a number of different "plugins" which can be run on the node. Plugins are typically small pieces of code for reading and processing sensor data, which is then enqueued to be sent to beehive.
 
 ### [wagman](https://github.com/waggle-sensor/wagman)
 
-Firmware and tools for the Wagman - our custom device for monitoring and keeping the node alive.
+Contains firmware and tools for the Wagman, our custom device for monitoring and keeping the node alive.
 
 ### [sensors](https://github.com/waggle-sensor/sensors)
 
-Firmware and tools for the Coresense - our custom sensor board used to collect a wide-variety of environmental data.
+Contains firmware and tools for the Coresense, our custom sensor board used to collect a wide-variety of environmental data. This is currently configured to be read by a plugin on the node controller.
