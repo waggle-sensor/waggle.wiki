@@ -43,6 +43,8 @@ Contains firmware and tools for the Coresense, our custom sensor board used to c
 
 ## Public Tools and Libraries
 
+We also maintain a few common tools and libraries to help ouselves and others write plugins and process the datasets.
+
 ### [data-tools](https://github.com/waggle-sensor/data-tools)
 
 Contains a variety of tools for working with the datasets.
