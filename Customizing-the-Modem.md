@@ -2,7 +2,14 @@
 
 We use [wvdial](https://github.com/wlach/wvdial) to manage our modem connection.
 
-For a brief intro to working wvdial on Linux, please see: https://wiki.archlinux.org/index.php/Wvdial
+## Installing wvdial
+
+On an Ubuntu based system, please run:
+
+```sh
+sudo apt-get update
+sudo apt-get install wvdial
+```
 
 ## Template Config
 
