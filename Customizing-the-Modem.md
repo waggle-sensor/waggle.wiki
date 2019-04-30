@@ -30,3 +30,13 @@ Password = ???                                              <- Please fill out
 Carrier Check = yes
 Auto Reconnect = yes
 ```
+
+## Testing the Configuration
+
+After saving the configuration to `/etc/wvdial.conf`, please run:
+
+```sh
+wvdial
+```
+
+It will take a moment, but should indicate that it has received an IP address.
