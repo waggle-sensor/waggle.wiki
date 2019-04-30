@@ -1,10 +1,8 @@
-# Customizing AoT Modem Configuration
+# Customizing and Testing AoT Modem Configuration
 
-We use [wvdial](https://github.com/wlach/wvdial) to manage our modem connection.
+In this guide, we assume that you're running an Ubuntu based Linux system. We use [wvdial](https://github.com/wlach/wvdial) to manage our modem connection.
 
 ## Installing wvdial
-
-On an Ubuntu based system, please run:
 
 ```sh
 sudo apt-get update
