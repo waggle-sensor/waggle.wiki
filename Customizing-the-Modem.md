@@ -17,8 +17,8 @@ is located at `/etc/wvdial.conf`.
 ```txt
 [Dialer Defaults]
 Init1 = ATZ
-Init2 = ??? Need config for your ???                        <- Please fill out
-Init3 = ??? local network ???                               <- Please fill out
+Init2 =                         <- Please fill out
+Init3 =                         <- Please fill out
 Check Def Route = yes
 Phone = *99#
 Idle Seconds = 0
@@ -28,10 +28,10 @@ Baud = 57600
 New PPPD = yes
 Dial Attempts = 2
 Abort on Busy = on
-Modem = *** provide modem device (ex. /dev/ttyACM0) ***     <- Please fill out
+Modem = /dev/ttyACM0            <- Please fill out
 ISDN = 0
-Username = ???                                              <- Please fill out
-Password = ???                                              <- Please fill out
+Username =                      <- Please fill out
+Password =                      <- Please fill out
 Carrier Check = yes
 Auto Reconnect = yes
 ```
