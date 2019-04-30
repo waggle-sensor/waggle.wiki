@@ -44,4 +44,8 @@ After saving the configuration to `/etc/wvdial.conf`, please run:
 wvdial
 ```
 
-It will take a moment, but should indicate that it has received an IP address.
+It will take a moment, but should indicate that it has received an IP address. After this, you should be able to ping an external site:
+
+```sh
+ping google.com
+```
